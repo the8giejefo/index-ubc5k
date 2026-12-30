@@ -1,0 +1,113 @@
+# COMPANION ASSETS (8 uploaded ONCE per repo at relative paths, NOT multiplied):
+[index-ubc5k] public/proxy.js -> https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/public/proxy.js
+[index-ubc5k] public/eaglet-proxy.png -> https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/public/eaglet-proxy.png
+[index-ubc5k] public/uv/sw.js -> https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/public/uv/sw.js
+[index-ubc5k] public/uv/uv.config.js -> https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/public/uv/uv.config.js
+[index-ubc5k] package.json -> https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/package.json
+[index-ubc5k] edge-functions/api/chat.js -> https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/edge-functions/api/chat.js
+[index-ubc5k] server.js -> https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/server.js
+[index-ubc5k] public/theme.js -> https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/public/theme.js
+
+==================================================
+
+# MULTIPLIED LINKS (100 total across 1 sites via godmode):
+https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/assets/v0001/index.html
+https://fastly.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/assets/v0001/index.html
+https://gcore.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/assets/v0001/index.html
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/assets/v0001/index.html
+https://cdn.statically.io/gh/the8giejefo/index-ubc5k/main/assets/v0001/index.html
+https://rawcdn.githack.com/the8giejefo/index-ubc5k/main/assets/v0001/index.html
+https://raw.githack.com/the8giejefo/index-ubc5k/main/assets/v0001/index.html
+https://raw.githubusercontent.com/the8giejefo/index-ubc5k/main/assets/v0001/index.html
+https://esm.sh/gh/the8giejefo/index-ubc5k@main/assets/v0001/index.html
+https://raw.esm.sh/gh/the8giejefo/index-ubc5k@main/assets/v0001/index.html
+https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/assets/v0001/app.html
+https://fastly.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/assets/v0001/app.html
+https://gcore.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/assets/v0001/app.html
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/assets/v0001/app.html
+https://cdn.statically.io/gh/the8giejefo/index-ubc5k/main/assets/v0001/app.html
+https://rawcdn.githack.com/the8giejefo/index-ubc5k/main/assets/v0001/app.html
+https://raw.githack.com/the8giejefo/index-ubc5k/main/assets/v0001/app.html
+https://raw.githubusercontent.com/the8giejefo/index-ubc5k/main/assets/v0001/app.html
+https://esm.sh/gh/the8giejefo/index-ubc5k@main/assets/v0001/app.html
+https://raw.esm.sh/gh/the8giejefo/index-ubc5k@main/assets/v0001/app.html
+https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/dist/v0001/index.html
+https://fastly.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/dist/v0001/index.html
+https://gcore.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/dist/v0001/index.html
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/dist/v0001/index.html
+https://cdn.statically.io/gh/the8giejefo/index-ubc5k/main/dist/v0001/index.html
+https://rawcdn.githack.com/the8giejefo/index-ubc5k/main/dist/v0001/index.html
+https://raw.githack.com/the8giejefo/index-ubc5k/main/dist/v0001/index.html
+https://raw.githubusercontent.com/the8giejefo/index-ubc5k/main/dist/v0001/index.html
+https://esm.sh/gh/the8giejefo/index-ubc5k@main/dist/v0001/index.html
+https://raw.esm.sh/gh/the8giejefo/index-ubc5k@main/dist/v0001/index.html
+https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/dist/v0001/app.html
+https://fastly.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/dist/v0001/app.html
+https://gcore.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/dist/v0001/app.html
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/dist/v0001/app.html
+https://cdn.statically.io/gh/the8giejefo/index-ubc5k/main/dist/v0001/app.html
+https://rawcdn.githack.com/the8giejefo/index-ubc5k/main/dist/v0001/app.html
+https://raw.githack.com/the8giejefo/index-ubc5k/main/dist/v0001/app.html
+https://raw.githubusercontent.com/the8giejefo/index-ubc5k/main/dist/v0001/app.html
+https://esm.sh/gh/the8giejefo/index-ubc5k@main/dist/v0001/app.html
+https://raw.esm.sh/gh/the8giejefo/index-ubc5k@main/dist/v0001/app.html
+https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/links/v0001/index.html
+https://fastly.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/links/v0001/index.html
+https://gcore.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/links/v0001/index.html
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/links/v0001/index.html
+https://cdn.statically.io/gh/the8giejefo/index-ubc5k/main/links/v0001/index.html
+https://rawcdn.githack.com/the8giejefo/index-ubc5k/main/links/v0001/index.html
+https://raw.githack.com/the8giejefo/index-ubc5k/main/links/v0001/index.html
+https://raw.githubusercontent.com/the8giejefo/index-ubc5k/main/links/v0001/index.html
+https://esm.sh/gh/the8giejefo/index-ubc5k@main/links/v0001/index.html
+https://raw.esm.sh/gh/the8giejefo/index-ubc5k@main/links/v0001/index.html
+https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/links/v0001/app.html
+https://fastly.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/links/v0001/app.html
+https://gcore.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/links/v0001/app.html
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/links/v0001/app.html
+https://cdn.statically.io/gh/the8giejefo/index-ubc5k/main/links/v0001/app.html
+https://rawcdn.githack.com/the8giejefo/index-ubc5k/main/links/v0001/app.html
+https://raw.githack.com/the8giejefo/index-ubc5k/main/links/v0001/app.html
+https://raw.githubusercontent.com/the8giejefo/index-ubc5k/main/links/v0001/app.html
+https://esm.sh/gh/the8giejefo/index-ubc5k@main/links/v0001/app.html
+https://raw.esm.sh/gh/the8giejefo/index-ubc5k@main/links/v0001/app.html
+https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/public/v0001/index.html
+https://fastly.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/public/v0001/index.html
+https://gcore.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/public/v0001/index.html
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/public/v0001/index.html
+https://cdn.statically.io/gh/the8giejefo/index-ubc5k/main/public/v0001/index.html
+https://rawcdn.githack.com/the8giejefo/index-ubc5k/main/public/v0001/index.html
+https://raw.githack.com/the8giejefo/index-ubc5k/main/public/v0001/index.html
+https://raw.githubusercontent.com/the8giejefo/index-ubc5k/main/public/v0001/index.html
+https://esm.sh/gh/the8giejefo/index-ubc5k@main/public/v0001/index.html
+https://raw.esm.sh/gh/the8giejefo/index-ubc5k@main/public/v0001/index.html
+https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/public/v0001/app.html
+https://fastly.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/public/v0001/app.html
+https://gcore.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/public/v0001/app.html
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/public/v0001/app.html
+https://cdn.statically.io/gh/the8giejefo/index-ubc5k/main/public/v0001/app.html
+https://rawcdn.githack.com/the8giejefo/index-ubc5k/main/public/v0001/app.html
+https://raw.githack.com/the8giejefo/index-ubc5k/main/public/v0001/app.html
+https://raw.githubusercontent.com/the8giejefo/index-ubc5k/main/public/v0001/app.html
+https://esm.sh/gh/the8giejefo/index-ubc5k@main/public/v0001/app.html
+https://raw.esm.sh/gh/the8giejefo/index-ubc5k@main/public/v0001/app.html
+https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/cdn/v0001/index.html
+https://fastly.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/cdn/v0001/index.html
+https://gcore.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/cdn/v0001/index.html
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/cdn/v0001/index.html
+https://cdn.statically.io/gh/the8giejefo/index-ubc5k/main/cdn/v0001/index.html
+https://rawcdn.githack.com/the8giejefo/index-ubc5k/main/cdn/v0001/index.html
+https://raw.githack.com/the8giejefo/index-ubc5k/main/cdn/v0001/index.html
+https://raw.githubusercontent.com/the8giejefo/index-ubc5k/main/cdn/v0001/index.html
+https://esm.sh/gh/the8giejefo/index-ubc5k@main/cdn/v0001/index.html
+https://raw.esm.sh/gh/the8giejefo/index-ubc5k@main/cdn/v0001/index.html
+https://cdn.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/cdn/v0001/app.html
+https://fastly.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/cdn/v0001/app.html
+https://gcore.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/cdn/v0001/app.html
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-ubc5k@main/cdn/v0001/app.html
+https://cdn.statically.io/gh/the8giejefo/index-ubc5k/main/cdn/v0001/app.html
+https://rawcdn.githack.com/the8giejefo/index-ubc5k/main/cdn/v0001/app.html
+https://raw.githack.com/the8giejefo/index-ubc5k/main/cdn/v0001/app.html
+https://raw.githubusercontent.com/the8giejefo/index-ubc5k/main/cdn/v0001/app.html
+https://esm.sh/gh/the8giejefo/index-ubc5k@main/cdn/v0001/app.html
+https://raw.esm.sh/gh/the8giejefo/index-ubc5k@main/cdn/v0001/app.html
